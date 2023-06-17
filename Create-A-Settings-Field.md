@@ -26,3 +26,13 @@ function pqrc_display_width() {
 }
 add_action("admin_init", "ptc_admin_init");
 </code></pre>
+## Retrieve data from settings field.
+<p>Now, to retrieve our data we will use get_option() method.</p>
+<p>here is code: </p>
+<pre><code>
+$height = get_option('pqrc_height');
+$width = get_option('pqrc_width');
+$height = $height ? $height: 150;
+$width = $width ? $width: 150;
+$qr_code_dimension = apply_filters("atc_qr_code_dimension", "{$height}x{$width}");
+</pre></code>
