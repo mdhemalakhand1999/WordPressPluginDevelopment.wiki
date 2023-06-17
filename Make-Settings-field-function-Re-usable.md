@@ -12,6 +12,6 @@ function pqrc_display_func($args) {
     printf("<input type='text' value='%s' name='%s' id='%s' />", $height, $args[0], $args[0]);
 }
 </code></pre>
-<p>here we have used one function named "pqrc_display_func" and detect by its arguments.
+<p>here we have used one function named "pqrc_display_func" and detect by its arguments.</p>
 ## Congratulations! For step up one level.
 Keep coading
