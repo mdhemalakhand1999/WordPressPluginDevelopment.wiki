@@ -9,3 +9,5 @@ function shortcode_button_func($attributes, $content) {
 }
  add_shortcode('button2', 'shortcode_button_func');
 </code></pre>
+<br/>
+Thats it. Congrats!
