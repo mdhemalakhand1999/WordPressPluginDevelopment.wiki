@@ -15,3 +15,13 @@
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Add-filter-hook-for-countries-(-checkbox-and-select-)">Add filter hook for countries ( checkbox and select )</a></li></br>
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Add-a-toggle-control-into-settings-page">Add a toggle control into settings page</a></li><br/>
 </ol>
+
+## Shortcode
+<ol>
+    <li><a href="#"></a></li>
+    <li><a href="#"></a></li>
+    <li><a href="#"></a></li>
+    <li><a href="#"></a></li>
+    <li><a href="#"></a></li>
+    <li><a href="#"></a></li>
+</ol>
