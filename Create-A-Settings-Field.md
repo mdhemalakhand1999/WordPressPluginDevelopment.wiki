@@ -36,3 +36,7 @@ $height = $height ? $height: 150;
 $width = $width ? $width: 150;
 $qr_code_dimension = apply_filters("atc_qr_code_dimension", "{$height}x{$width}");
 </pre></code>
+
+#Congratulation
+<p>Thats it. Congratulation for create your first settings field!</p>
+<b>Happy Coading</b>
