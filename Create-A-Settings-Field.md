@@ -1,12 +1,12 @@
 ##Create A Settings Field
-Let's create a settings field in our general page ( settings->general )
+<p>Let's create a settings field in our general page ( settings->general )</p>
 
-we will use 'admin_init' hook for create our custom settings field.
-ok.
-So! for create a settings field We will use <code>add_settings_field(id, title, callback, page)</code> method.
-After create settings field, then we need register these settings. So we will use <code>register_setting(option_group, option_name, args)</code>
-Now we will display our form using callback ( which we was initialized on add_settings_field.
-<b>Here is complete code: </b>
+<p>we will use 'admin_init' hook for create our custom settings field.</p>
+ok.<br/>
+<p>So! for create a settings field We will use <code>add_settings_field(id, title, callback, page)</code> method.</p>
+<p>After create settings field, then we need register these settings. So we will use <code>register_setting(option_group, option_name, args)</code></p>
+<p>Now we will display our form using callback ( which we was initialized on add_settings_field.</p>
+<b>Here is complete code: </b><br/>
 <pre><code>
 function ptc_admin_init() {
     add_settings_field('pqrc_height', __("Height"), 'pqrc_display_height', 'general');
