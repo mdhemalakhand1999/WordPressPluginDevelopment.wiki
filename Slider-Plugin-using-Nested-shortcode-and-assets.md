@@ -1,0 +1,1 @@
+Slider Plugin using Nested shortcode and assets
