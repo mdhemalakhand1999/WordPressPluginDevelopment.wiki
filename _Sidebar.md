@@ -18,7 +18,7 @@
 
 ## Shortcode
 <ol>
-    <li><a href="#"></a></li>
+    <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Create-a-shortcode-plugin">Create a shortcode plugin</a></li>
     <li><a href="#"></a></li>
     <li><a href="#"></a></li>
     <li><a href="#"></a></li>
