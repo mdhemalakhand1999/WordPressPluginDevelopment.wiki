@@ -23,3 +23,12 @@ function FUNCTION_NAME(){
     // your functionality here
 }
 add_action("HOOK_NAME", "FUNCTION_NAME");
+</pre></code>
+## We can also define hook priority
+<pre><code>
+add_action("HOOK_NAME", "FUNCTION_NAME", "HOOK_PRIORITY_NUMBER");
+</pre></code>
+
+## Remove Hook
+Now lets remote hook
+<pre><code>remove_action("HOOK_NAME", "HOOK_PRIORITY_NUMBER");</code></pre>
