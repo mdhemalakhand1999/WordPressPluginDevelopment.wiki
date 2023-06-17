@@ -1,0 +1,28 @@
+##Create A Settings Field
+Let's create a settings field in our general page ( settings->general )
+
+we will use 'admin_init' hook for create our custom settings field.
+ok.
+So! for create a settings field We will use <code>add_settings_field(id, title, callback, page)</code> method.
+After create settings field, then we need register these settings. So we will use <code>register_setting(option_group, option_name, args)</code>
+Now we will display our form using callback ( which we was initialized on add_settings_field.
+<b>Here is complete code: </b>
+<pre><code>
+function ptc_admin_init() {
+    add_settings_field('pqrc_height', __("Height"), 'pqrc_display_height', 'general');
+    add_settings_field('pqrc_width', __("Width"), 'pqrc_display_width', 'general');
+
+    register_setting('general', 'pqrc_height', array('sanitize_callback' => 'esc_attr'));
+    register_setting('general', 'pqrc_width', array('sanitize_callback' => 'esc_attr'));
+}
+
+function pqrc_display_height() {
+    $height = get_option("pqrc_height");
+    printf("<input type='text' value='%s' name='%s' id='%s' />", $height, 'pqrc_height', 'pqrc_height');
+}
+function pqrc_display_width() {
+    $width = get_option("pqrc_width");
+    printf("<input type='text' value='%s' name='%s' id='%s' />", $width, 'pqrc_width', 'pqrc_width');
+}
+add_action("admin_init", "ptc_admin_init");
+</code></pre>
