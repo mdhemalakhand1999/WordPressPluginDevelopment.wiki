@@ -5,7 +5,7 @@
 <p>And after that we will insert settings into this section using <code>add_settings_field(id, title, callback, page, section)</code></p>
 
 <p>Here are detailed code: </p>
-<pre><code>
+<code><pre>
 function ptc_admin_init() {
     add_settings_section('pqrc_section', __('QR Code Scanner', 'ptc'), 'pqrc_callback', 'general');
 
@@ -27,4 +27,5 @@ function pqrc_display_width() {
     $width = get_option("pqrc_width");
     printf("<input type='text' value='%s' name='%s' id='%s' />", $width, 'pqrc_width', 'pqrc_width');
 }
-</code></pre>
+
+</pre></code>
