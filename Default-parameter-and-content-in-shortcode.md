@@ -1,5 +1,7 @@
 We can use shortcode_atts() function for set default attributes in shortcode.
 <br/>
+Shortcode: [button2 url=#]Buy Now[/button2]
+<br/>
 Here is compelte demo:
 <pre><code>
 /**
