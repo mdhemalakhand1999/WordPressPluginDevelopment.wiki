@@ -7,11 +7,11 @@
 <p>Here are detailed code: </p>
 <pre>
 <code>
-function ptc_admin_init() {
+ffunction ptc_admin_init() {
     add_settings_section('pqrc_section', __('QR Code Scanner', 'ptc'), 'pqrc_callback', 'general');
 
-    add_settings_field('pqrc_height', __("Height"), 'pqrc_display_height', 'general');
-    add_settings_field('pqrc_width', __("Width"), 'pqrc_display_width', 'general');
+    add_settings_field('pqrc_height', __("Height"), 'pqrc_display_height', 'general', 'pqrc_section');
+    add_settings_field('pqrc_width', __("Width"), 'pqrc_display_width', 'general', 'pqrc_section');
 
     register_setting('general', 'pqrc_height', array('sanitize_callback' => 'esc_attr'));
     register_setting('general', 'pqrc_width', array('sanitize_callback' => 'esc_attr'));
