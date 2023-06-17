@@ -30,5 +30,5 @@ add_action("HOOK_NAME", "FUNCTION_NAME", "HOOK_PRIORITY_NUMBER");
 </pre></code>
 
 ## Remove Hook
-Now lets remote hook
+Now lets remove hook
 <pre><code>remove_action("HOOK_NAME", "HOOK_PRIORITY_NUMBER");</code></pre>
