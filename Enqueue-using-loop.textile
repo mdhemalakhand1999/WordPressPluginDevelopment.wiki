@@ -1,0 +1,13 @@
+<p>We can enqueue file using loop</p>
+Here is example: <br/>
+<pre><code>$js_files = array(
+    'asn-main-js' => array(
+        'url' => ASN_PUBLIC_ASSETS.'js/main.js',
+        'dependency' => array('jquery')
+    )
+);
+foreach($js_files as $index=>$file) {
+    wp_enqueue_script($index, $file['url'], $file['dependency'], $this->version, true);
+}</code></pre>
+<p>Thats it. Congrats for learning new things. </p>
+<h3>Happy Coading</h3>
