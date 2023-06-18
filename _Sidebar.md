@@ -32,7 +32,7 @@
 <ol>
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Introduction-to-assets-management">Introduction to assets management</a></li>
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Asset-Dependency-Management">Assets Dependency Management</a></li>
-<li><a href="#"></a></li>
+<li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Send-Data-From-WordPress-Backend-(php)-To-Javascript">Send Data From WordPress Backend (php) To Javascript</a></li>
 <li><a href="#"></a></li>
 <li><a href="#"></a></li>
 <li><a href="#"></a></li>
