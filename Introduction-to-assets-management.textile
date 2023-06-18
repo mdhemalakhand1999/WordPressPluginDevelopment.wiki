@@ -93,3 +93,5 @@ class AssetsNinja {
 }
 AssetsNinja();
 </code></pre>
+
+<h2>That's it! Congrats for done successfully.</h2>
