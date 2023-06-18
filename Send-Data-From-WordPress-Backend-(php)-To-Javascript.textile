@@ -1,6 +1,7 @@
 <p>We can send data from php to js using <code>wp_localize_script(handle, variable_name, data)</code></p>
 <p>Here is complete code: </p><br/>
-<pre><code><?php
+<pre><code>
+<?php
 class AssetsNinja {
     public function __construct() {
         add_action("wp_enqueue_scripts", array($this, "load_front_assets"));
