@@ -27,3 +27,9 @@
 <ol>
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Slider-Plugin-using-Nested-shortcode-and-assets">Slider Plugin using Nested shortcode and assets</a></li>
 </ol>
+
+## Assets Management
+<ol>
+<li><a href="#"></a></li>
+<li><a href="#"></a></li>
+</ol>
