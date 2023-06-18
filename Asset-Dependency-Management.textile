@@ -1,0 +1,63 @@
+<p>First we can define our essential constants.</p>
+<pre><code>define("ASN_ASSETS", plugin_dir_url(__FILE__). 'assets/');
+define("ASN_PUBLIC_ASSETS", plugin_dir_url(__FILE__). 'assets/public/');
+define("ASN_ADMIN_ASSETS", plugin_dir_url(__FILE__). 'assets/ADMIN/');
+define("ASN_VERSION", time());</pre></code><br/>
+<p>Now we can define our version</p>
+<pre><code>class AssetsNinja {
+    private $version;
+    public function __construct() {
+        $this->version = ASN_VERSION;
+    }
+}
+new AssetsNinja();
+</code></pre><br/>
+<p>Now we will define our essential frontend dependency. </p>
+<pre><code>function load_front_assets() {
+    wp_enqueue_style( 'asn-style-css', ASN_PUBLIC_ASSETS.'css/style.css', null, $this->version );
+    wp_enqueue_script('asn-main-js', ASN_PUBLIC_ASSETS.'js/main.js', array('jquery'), $this->version, true);
+}
+</code></pre><br/>
+<p>Note: We can also manage dependency (css or js) for define about which file should load after dependency.</p>
+<br/>
+<p>Here is complete code: </p><br/>
+<pre><code><?php
+/**
+ * @package assetsninja
+ */
+/*
+Plugin Name: assetsninja
+Plugin URI: https://assetsninja.com/
+Description: assetsninja plugin is a light weight for count words.
+Version: 1.0
+Requires at least: 1.0
+Requires PHP: 5.2
+Author: HemalRika(HR) Foundation
+Author URI: https://hemalrika-hr.com
+License: GPLv2 or later
+Text Domain: assetsninja
+*/
+
+define("ASN_ASSETS", plugin_dir_url(__FILE__). 'assets/');
+define("ASN_PUBLIC_ASSETS", plugin_dir_url(__FILE__). 'assets/public/');
+define("ASN_ADMIN_ASSETS", plugin_dir_url(__FILE__). 'assets/ADMIN/');
+define("ASN_VERSION", time());
+class AssetsNinja {
+    private $version;
+    public function __construct() {
+        $this->version = ASN_VERSION;
+        add_action("plugins_loaded", array($this, "load_textdomain"));
+        add_action("wp_enqueue_scripts", array($this, "load_front_assets"));
+    }
+    function load_textdomain() {
+        load_plugin_textdomain( 'assetsninja', false, plugin_dir_url(__FILE__).'/languages' );
+    }
+    function load_front_assets() {
+        wp_enqueue_style( 'asn-style-css', ASN_PUBLIC_ASSETS.'css/style.css', null, $this->version );
+        wp_enqueue_script('asn-main-js', ASN_PUBLIC_ASSETS.'js/main.js', array('jquery'), $this->version, true);
+    }
+}
+new AssetsNinja();
+</code></pre>
+<p>Note: We will create main.js and css on <code>assets/public/js/main.js</code> and <code>assets/public/css/style.css</code></p><br/>
+<h2>That's it. Congrats!</h2> 
