@@ -1,0 +1,46 @@
+Hey!<br/>
+<p>Welcome to assets management first tutorial</p>
+<p>Here we will able to learn about how we can utilize our assets with Wordpress standard. </p>
+
+<p>Plugin File structure:</p><br/>
+<pre><code>/plugin-name
+     plugin-name.php
+     uninstall.php
+     /languages
+     /includes
+     /admin
+          /js
+          /css
+          /images
+     /public
+          /js
+          /css
+          /images
+</code></pre>
+
+<br/>
+<p>So! lets get started</p>
+<p> Create a plugin starter boilarplate and register class</p>
+<pre><code><?php
+/**
+ * @package assetsninja
+ */
+/*
+Plugin Name: assetsninja
+Plugin URI: https://assetsninja.com/
+Description: assetsninja plugin is a light weight for count words.
+Version: 1.0
+Requires at least: 1.0
+Requires PHP: 5.2
+Author: HemalRika(HR) Foundation
+Author URI: https://hemalrika-hr.com
+License: GPLv2 or later
+Text Domain: assetsninja
+*/
+
+
+class AssetsNinja {
+
+}
+AssetsNinja();
+</code></pre>
