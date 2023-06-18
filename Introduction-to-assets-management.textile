@@ -44,3 +44,52 @@ class AssetsNinja {
 }
 AssetsNinja();
 </code></pre>
+<br/>
+<p>Now lets first add textdomain into our plugin.</p>
+<br/>
+<pre><code>class AssetsNinja {
+    public function __construct() {
+        add_action("plugins_loaded", array($this, "load_textdomain"));
+    }
+    function load_textdomain() {
+        load_plugin_textdomain( 'assetsninja', false, plugin_dir_url(__FILE__).'/languages' );
+    }
+}
+AssetsNinja();
+</code></pre>
+<br/>
+<p>Now we can enqueue our essential js and css file using <code>wp_enqueue_scripts</code> hook.</p>
+<br/>
+<p>Here is complete code: </p>
+<pre><code><?php
+/**
+ * @package assetsninja
+ */
+/*
+Plugin Name: assetsninja
+Plugin URI: https://assetsninja.com/
+Description: assetsninja plugin is a light weight for count words.
+Version: 1.0
+Requires at least: 1.0
+Requires PHP: 5.2
+Author: HemalRika(HR) Foundation
+Author URI: https://hemalrika-hr.com
+License: GPLv2 or later
+Text Domain: assetsninja
+*/
+
+
+class AssetsNinja {
+    public function __construct() {
+        add_action("plugins_loaded", array($this, "load_textdomain"));
+        add_action("wp_enqueue_scripts", array($this, "load_front_assets"));
+    }
+    function load_textdomain() {
+        load_plugin_textdomain( 'assetsninja', false, plugin_dir_url(__FILE__).'/languages' );
+    }
+    function load_front_assets() {
+        
+    }
+}
+AssetsNinja();
+</code></pre>
