@@ -7,7 +7,6 @@ class AssetsNinja {
     }
     function load_front_assets() {
         wp_enqueue_script('asn-main-js', ASN_PUBLIC_ASSETS.'js/main.js', array('jquery'), $this->version, true);
-
         $data = [
             'name' => 'MD hemal akhand',
             'email' => 'hemalrika@gmail.com'
