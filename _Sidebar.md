@@ -34,6 +34,7 @@
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Asset-Dependency-Management">Assets Dependency Management</a></li>
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Send-Data-From-WordPress-Backend-(php)-To-Javascript">Send Data From WordPress Backend (php) To Javascript</a></li>
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Conditional-Enqueue-file-on-admin-panel">Conditional Enqueue file on admin panel</a></li>
-<li><a href="#"></a></li>
+<li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Style-Script-Enqueue-Priority">Style Script Enqueue Priority
+</a></li>
 <li><a href="#"></a></li>
 </ol>
