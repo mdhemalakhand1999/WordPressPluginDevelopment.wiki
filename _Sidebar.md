@@ -36,5 +36,5 @@
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Conditional-Enqueue-file-on-admin-panel">Conditional Enqueue file on admin panel</a></li>
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Style-Script-Enqueue-Priority">Style or Script Enqueue Priority
 </a></li>
-<li><a href="#"></a></li>
+<li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Add-inline-style-or-script">Add inline style or script</a></li>
 </ol>
