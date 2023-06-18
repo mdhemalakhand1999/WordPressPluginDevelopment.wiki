@@ -1,12 +1,12 @@
 <p>For enqueue on admin panel with condition</p><br/>
 <p>First we will need a action hook. which is: <code>add_action("admin_enqueue_scripts", array($this, "load_admin_assets"));</code></p>
 <p>Then we will create <code>load_admin_assets()</code> function.</p><br/>
-<code><pre>function load_admin_assets($screen) {
+<pre><code>function load_admin_assets($screen) {
     $_screen = get_current_screen();
     if('edit.php' == $screen && 'page' == $_screen->post_type) {
         wp_enqueue_script('admin-js', ASN_ADMIN_ASSETS. 'js/admin.js', array('jquery'), $this->version, true);
     }
-}</pre></code><br/>
+}</code></pre><br/>
 <p>Here <code>get_current_screen()</code> will show all essential meta data for use.</p>
 <p>And final code: </p>
 <pre><code><?php
