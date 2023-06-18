@@ -31,7 +31,7 @@
 ## Assets Management
 <ol>
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Introduction-to-assets-management">Introduction to assets management</a></li>
-<li><a href="#"></a></li>
+<li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Asset-Dependency-Management">Asset Dependency Management</a></li>
 <li><a href="#"></a></li>
 <li><a href="#"></a></li>
 <li><a href="#"></a></li>
