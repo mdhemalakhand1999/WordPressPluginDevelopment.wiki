@@ -42,6 +42,6 @@
 <ol>
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Simple-Meta-Box">Create simple meta box</a></li>
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Checkbox-in-meta-field">Checkbox in meta field</a></li>
-<li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Metabox-styling">Metabox Styling</a></li>
-<li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Metabox-styling">Metabox Styling</a></li>
+<li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Metabox-styling">Metabox Styling
+<li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Metabox-styling">Datepicker</a></li</a></li>
 </ol>
