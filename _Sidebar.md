@@ -38,7 +38,7 @@
 </a></li>
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Add-inline-style-or-script">Add inline style or script</a></li>
 </ol>
-## Metabox, Meta Field, Meta Value
+<h2> Metabox, Meta Field, Meta Value</h2>
 <ol>
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Simple-Meta-Box">Create simple meta box</a></li>
 </ol>
