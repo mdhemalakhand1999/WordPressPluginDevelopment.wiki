@@ -62,4 +62,6 @@
 <ol>
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Column-Management-On-All-Posts">Column Management On All Posts
 </a></li>
+<li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Show-column-data">Show column data
+</a></li>
 </ol>
