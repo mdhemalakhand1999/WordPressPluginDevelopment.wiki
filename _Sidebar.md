@@ -50,4 +50,6 @@
 </a></li</a></li>
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Meta-field-for-taxonomy-category-tags">Meta field for taxonomy/tag
 </a></li</a></li>
+<li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Metafield-in-custom-taxonomy">Metafield in custom taxonomy
+</a></li</a></li>
 </ol>
