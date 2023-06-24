@@ -83,4 +83,5 @@
 <h2>Custom Post Type</h2>
 <ol>
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Create-a-simple-custom-post-type">Create a simple custom post type</a></li>
+<li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Code-Generation-Tool">Code Generation Tool</a></li>
 </ol>
