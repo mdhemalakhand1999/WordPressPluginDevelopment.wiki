@@ -75,4 +75,5 @@
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/use-WP_Query">use WP_Query</a></li>
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/WP-Query-Class-Relationship-&-Joining">WP Query Class Relationship & Joining</a></li>
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Custom-Query-With-Month-Year-Post-Status">Custom Query With Month Year Post Status</a></li>
+<li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Custom-query-with-post-format">Custom query with post format</a></li>
 </ol>
