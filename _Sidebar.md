@@ -64,4 +64,7 @@
 </a></li>
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Show-column-data">Show column data
 </a></li>
+<li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Sortable-column">Sortable column
+
+</a></li>
 </ol>
