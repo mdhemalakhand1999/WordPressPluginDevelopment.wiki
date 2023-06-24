@@ -64,7 +64,6 @@
 </a></li>
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Show-column-data">Show column data
 </a></li>
-<li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Sortable-column">Sortable column
-
-</a></li>
+<li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Sortable-column">Sortable column</a></li>
+<li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Working-With-Sortable-Filter-For-Posts">Working With Sortable Filter For Posts</a></li>
 </ol>
