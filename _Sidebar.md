@@ -66,4 +66,5 @@
 </a></li>
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Sortable-column">Sortable column</a></li>
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Working-With-Sortable-Filter-For-Posts">Working With Sortable Filter For Posts</a></li>
+<li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/WordCount-Filter-using-Compare-meta-query">WordCount Filter using Compare meta query</a></li>
 </ol>
