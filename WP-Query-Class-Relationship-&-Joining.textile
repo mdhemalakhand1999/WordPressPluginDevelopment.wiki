@@ -1,0 +1,32 @@
+<pre><code><?php
+/**
+ * Template Name: Custom query template
+ */
+?>
+<?php get_header(); ?>
+<?php
+$posts_per_page = 2;
+$_p = new WP_Query(
+    array(
+    'posts_per_page' => $posts_per_page,
+    'tax_query' => array(
+        'relation' => 'OR',
+        array(
+            'taxonomy' => 'category',
+            'field' => 'slug',
+            'terms' => array('block')
+        ),
+        array(
+            'taxonomy' => 'post_tag',
+            'field' => 'slug',
+            'terms' => array('content')
+        )
+    )
+));
+
+while($_p->have_posts()) {
+    $_p->the_post(); ?>
+    <h1 class="title"><?php the_title(); ?></h1>
+<?php } wp_reset_query();;
+?>
+<?php get_footer(); ?></code></pre>
