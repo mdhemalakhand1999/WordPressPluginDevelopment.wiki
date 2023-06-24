@@ -56,4 +56,5 @@
 </a></li</a></li>
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Multiple-post-select">Multiple post select
 </a></li</a></li>
+<li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Metabox-For-Select-Taxonomy-Term">Metabox For Select Taxonomy Term</a></li</a></li>
 </ol>
