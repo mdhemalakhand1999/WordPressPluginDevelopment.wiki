@@ -1,0 +1,33 @@
+<pre><code><?php
+/**
+ * Template Name: Custom query template
+ */
+?>
+<?php get_header(); ?>
+<?php
+$post_ids       = array(34, 51, 150, 163, 21);
+$posts_per_page = 2;
+$_p = get_posts(array(
+    'posts_per_page' => $posts_per_page,
+    'posts__in' => $post_ids,
+    'orderby' => 'posts__in'
+));
+
+foreach($_p as $post) {
+    setup_postdata($post);?>
+    <h1 class="title"><?php the_title(); ?></h1>
+<?php } wp_reset_postdata();
+?>
+<div class="container post-pagination">
+        <div class="row">
+            <div class="col-md-4"></div>
+            <div class="col-md-8">
+                <?php
+                echo paginate_links( array(
+                    'total' => ceil( count( $post_ids ) / $posts_per_page )
+                ) );
+                ?>
+            </div>
+        </div>
+    </div>
+<?php get_footer(); ?></code></pre>
