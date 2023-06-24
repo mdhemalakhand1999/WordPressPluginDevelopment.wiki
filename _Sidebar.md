@@ -73,4 +73,5 @@
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Custom-Query">Create new page</a></li>
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Custom-Query-Pagination">Custom Query Pagination</a></li>
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/use-WP_Query">use WP_Query</a></li>
+<li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/WP-Query-Class-Relationship-&-Joining">WP Query Class Relationship & Joining</a></li>
 </ol>
