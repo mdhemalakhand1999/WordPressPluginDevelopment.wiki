@@ -1,0 +1,21 @@
+<pre><code><?php
+/**
+ * Template Name: Custom query template
+ */
+?>
+<?php get_header(); ?>
+<?php
+$_p = new WP_Query(
+    array(
+        'monthnum' => 11,
+        'year' => 2018,
+        'post_status' => 'publish'
+    )
+);
+
+while($_p->have_posts()) {
+    $_p->the_post(); ?>
+    <h1 class="title"><?php the_title(); ?></h1>
+<?php } wp_reset_query();;
+?>
+<?php get_footer(); ?></code></pre>
