@@ -1,0 +1,3 @@
+<p>We can use some code generation tool</p>
+1. <a href="https://www.wp-hasty.com/">WP Hasty</a>
+2. <a href="https://generatewp.com/">generatewp</a>
