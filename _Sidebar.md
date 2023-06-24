@@ -58,3 +58,8 @@
 </a></li</a></li>
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Metabox-For-Select-Taxonomy-Term">Metabox For Select Taxonomy Term</a></li</a></li>
 </ol>
+<h2>Column Management And Filter</h2>
+<ol>
+<li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Column-Management-On-All-Posts">Column Management On All Posts
+</a></li>
+</ol>
