@@ -78,4 +78,5 @@
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Custom-query-with-post-format">Custom query with post format</a></li>
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Custom-Query-With-Meta-Query-&-Meta-value">Custom Query With Meta Query & Meta value</a></li>
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Query-Using-Multiple-Meta-Key-&-Meta-value">Query Using Multiple Meta Key & Meta value</a></li>
+<li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Modify-Main-Query">Modify Main Query</a></li>
 </ol>
