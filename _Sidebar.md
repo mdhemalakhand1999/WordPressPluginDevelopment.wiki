@@ -70,5 +70,5 @@
 </ol>
 <h2>Custom Query</h2>
 <ol>
-<li><a href="#"></a></li>
+<li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Custom-Query">Create new page</a></li>
 </ol>
