@@ -52,4 +52,6 @@
 </a></li</a></li>
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Metafield-in-custom-taxonomy">Metafield in custom taxonomy
 </a></li</a></li>
+<li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Dropdown-metafield-for-post-select">Dropdown metafield for post select
+</a></li</a></li>
 </ol>
