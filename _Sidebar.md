@@ -46,4 +46,6 @@
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Metabox-styling">Metabox Datepicker</a></li</a></li>
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Metabox-dropdown">Metabox Dropdown</a></li</a></li>
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Image-metafield">Image metafield</a></li</a></li>
+<li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Extra-social-metafield">Extra social metafield
+</a></li</a></li>
 </ol>
