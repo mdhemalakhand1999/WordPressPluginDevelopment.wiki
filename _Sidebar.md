@@ -80,3 +80,7 @@
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Query-Using-Multiple-Meta-Key-&-Meta-value">Query Using Multiple Meta Key & Meta value</a></li>
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Modify-Main-Query">Modify Main Query</a></li>
 </ol>
+<h2>Custom Post Type</h2>
+<ol>
+<li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Create-a-simple-custom-post-type">Create a simple custom post type</a></li>
+</ol>
