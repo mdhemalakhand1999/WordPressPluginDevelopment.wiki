@@ -48,4 +48,6 @@
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Image-metafield">Image metafield</a></li</a></li>
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Extra-social-metafield">Extra social metafield
 </a></li</a></li>
+<li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Meta-field-for-taxonomy-category-tags">Meta field for taxonomy/tag
+</a></li</a></li>
 </ol>
