@@ -88,4 +88,5 @@
 <h2>Send mail/sms</h2>
 <ol>
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Send-mail-using-phpmailer">Send mail using phpmailer</a></li>
+<li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Send-sms-using-twilio">Send sms using twilio</a></li>
 </ol>
