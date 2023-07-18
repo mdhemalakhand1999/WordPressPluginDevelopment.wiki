@@ -11,7 +11,7 @@
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Make-Settings-field-function-Re-usable">Make settings field reusable</a></li><br/>
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Setting-Section">Create Settings Section</a></li><br/>
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Create-Select-Setting">Create Select Settings</a></li><br/>
-<li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Add-multiple-checkbox-into-general-settings">Multiple checkbox settings field</a></li><br/>
+<li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Add-multiple-checkbox-into-general-settings">Multiple checkbox settings field</a></li>
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Add-filter-hook-for-countries-(-checkbox-and-select-)">Add filter hook for countries ( checkbox and select )</a></li></br>
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Add-a-toggle-control-into-settings-page">Add a toggle control into settings page</a></li><br/>
 </ol>
