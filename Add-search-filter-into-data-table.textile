@@ -1,3 +1,32 @@
+<h2>Our form will be</h2>
+<pre><code><form method="GET">
+    <?php
+    // for search form into table
+    $table->search_box('search', 'search_id');
+    // for display table
+    $table->display();
+    ?>
+    <!-- this input used for prevent page redirect on submit -->
+    <input type="hidden" name="page" value="<?php echo $_REQUEST['page']; ?>">
+</form></code></pre>
+<h2>Then we need check if search submitted: </h2>
+<pre><code>// if search submit, then apply filter for each row
+if ( isset( $_REQUEST['s'] ) && !empty($_REQUEST['s']) ) {
+    $data = array_filter( $data, 'datatable_search_by_name' );
+}</code></pre>
+
+<h2>Now let's create our "datatable_search_by_name" function</h2>
+<pre><code>// this function will work for each row of data
+function datatable_search_by_name($item) {
+    $name        = strtolower( $item['name'] );
+	$search_name = sanitize_text_field( $_REQUEST['s'] );
+	if ( strpos( $name, $search_name ) !== false ) {
+		return true;
+	}
+
+	return false;
+}</code></pre>
+
 <h2>Here is our complete code</h2>
 <pre><code><?php
 /**
