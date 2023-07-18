@@ -93,4 +93,5 @@
 <h2>Data Table</h2>
 <ol>
 <li><a href="https://github.com/mdhemalakhand1999/WordPressPluginDevelopment/wiki/Create-admin-menu-and-page">Create admin menu and page</a></li>
+<li><a href="https://github.com/mdhemalakhand1999/WordPressPluginDevelopment/wiki/Display-data-table-using-WP_List_Table">Display data table using WP_List_Table</a></li>
 </ol>
