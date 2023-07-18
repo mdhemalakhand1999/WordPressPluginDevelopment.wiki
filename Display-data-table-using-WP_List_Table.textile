@@ -1,0 +1,128 @@
+<h2>class.persons-table.php</h2>
+
+<pre><code><?php
+// first add class-wp-list-table.php
+if ( ! class_exists( "WP_List_Table" ) ) {
+	require_once( ABSPATH . "wp-admin/includes/class-wp-list-table.php" );
+}
+
+class Persons_Table extends WP_List_Table {
+    // construct first
+    function __construct( $args = array()) {
+        parent::__construct($args);
+    }
+    // set data
+    function set_data($data) {
+        $this->items = $data;
+    }
+    // set our custom columns
+    function get_columns() {
+        return [
+            'cb' => '<input type="checkbox" />',
+            'name' => 'Name',
+            'email' => 'Email',
+            'age' => 'Age'
+        ];
+    }
+    function prepare_items() {
+        // get columns
+        $this->_column_headers = array($this->get_columns());
+    }
+    // for insert data into table ( item is each row)
+    function column_default($item, $column_name) {
+        return $item[$column_name];
+    }
+}</code></pre>
+
+<h2>dataset.php</h2>
+<pre><code><?php
+$data = [
+	[
+		'id'=>1,
+		'name'=>'John Doe',
+		'email'=>'john@doe.com',
+		'age'=>23,
+		'sex'=>'M'
+	],[
+		'id'=>2,
+		'name'=>'Jane Doe',
+		'email'=>'jane@doe.com',
+		'age'=>24,
+		'sex'=>'F'
+	],[
+		'id'=>3,
+		'name'=>'Jimmy Doe',
+		'email'=>'jimmy@doe.com',
+		'age'=>21,
+		'sex'=>'M'
+	],[
+		'id'=>4,
+		'name'=>'Jessy Doe',
+		'email'=>'jessy@doe.com',
+		'age'=>26,
+		'sex'=>'F'
+	],[
+		'id'=>5,
+		'name'=>'Jack Doe',
+		'email'=>'jack@doe.com',
+		'age'=>27,
+		'sex'=>'M'
+	],[
+		'id'=>6,
+		'name'=>'Jason Doe',
+		'email'=>'jason@doe.com',
+		'age'=>28,
+		'sex'=>'M'
+	],[
+        'id'=>7,
+        'name'=>'John Wick',
+        'email'=>'john@wick.com',
+        'age'=>26,
+        'sex'=>'M'
+    ]
+];</code></pre>
+<h2>data-table.php</h2>
+<pre><code><?php
+/**
+ * @package data_table
+ */
+/*
+Plugin Name: Data table
+Plugin URI: https://ptc.com/
+Description: Data table plugin is a light weight for count words.
+Version: 1.0
+Requires at least: 1.0
+Requires PHP: 5.2
+Author: HemalRika(HR) Foundation
+Author URI: https://hemalrika-hr.com
+License: GPLv2 or later
+Text Domain: data_table
+*/
+require_once "class.persons-table.php";
+function datatable_admin_menu() {
+    // create a menu on admin page
+    add_menu_page("Data Table", "Data Table", "manage_options", "datatable", "datatable_display_func");
+}
+add_action("admin_menu", "datatable_admin_menu");
+function datatable_display_func() {
+    include_once "dataset.php";
+    // create table  using Persons_Table class
+    $table = new Persons_Table();
+    // insert data into table
+    $table->set_data($data);
+    // now prepare all items
+    $table->prepare_items();
+    ?>
+    <div class="wrap">
+        <h2>Persons</h2>
+        <form method="GET">
+            <?php
+            // for search form into table
+            $table->search_box('search', 'search_id');
+            // for display table
+            $table->display();
+            ?>
+        </form>
+    </div>
+    <?php 
+}</code></pre>
