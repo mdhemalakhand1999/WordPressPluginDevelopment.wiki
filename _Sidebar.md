@@ -96,5 +96,5 @@
 <li><a href="https://github.com/mdhemalakhand1999/WordPressPluginDevelopment/wiki/Display-data-table-using-WP_List_Table">Display data table using WP_List_Table</a></li>
 </ol>
 <ol>
-<li><a herf="https://github.com/mdhemalakhand1999/WordPressPluginDevelopment/wiki/Change-data-for-column">Change data for column</a></li>
+<li><a href="https://github.com/mdhemalakhand1999/WordPressPluginDevelopment/wiki/Change-data-for-column">Change data for column</a></li>
 </ol>
