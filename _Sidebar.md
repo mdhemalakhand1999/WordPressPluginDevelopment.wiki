@@ -90,3 +90,7 @@
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Send-mail-using-phpmailer">Send mail using phpmailer</a></li>
 <li><a href="https://github.com/hemalrika/WordPressPluginDevelopment/wiki/Send-sms-using-twilio">Send sms using twilio</a></li>
 </ol>
+<h2>Data Table</h2>
+<ol>
+<li><a href="https://github.com/mdhemalakhand1999/WordPressPluginDevelopment/wiki/Create-admin-menu-and-page">Create admin menu and page</a></li>
+</ol>
