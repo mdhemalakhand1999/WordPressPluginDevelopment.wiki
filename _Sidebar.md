@@ -96,4 +96,5 @@
 <li><a href="https://github.com/mdhemalakhand1999/WordPressPluginDevelopment/wiki/Display-data-table-using-WP_List_Table">Display data table using WP_List_Table</a></li>
 <li><a href="https://github.com/mdhemalakhand1999/WordPressPluginDevelopment/wiki/Change-data-for-column">Change data for column</a></li>
 <li><a href="https://github.com/mdhemalakhand1999/WordPressPluginDevelopment/wiki/Add-search-filter-into-data-table">Add search filter into data table</a></li>
+<li><a href="https://github.com/mdhemalakhand1999/WordPressPluginDevelopment/wiki/Add-Sort-Feature-Into-Table">Add Sort Feature Into Table</a></li>
 </ol>
