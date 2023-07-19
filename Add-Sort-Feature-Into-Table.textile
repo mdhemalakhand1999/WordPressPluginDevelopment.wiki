@@ -1,0 +1,18 @@
+<h2>First add <code>get_sortable_columns()</code> function to add sort option in top heading</h2>
+<pre><code>/**
+    * For sortable columns
+*/
+function get_sortable_columns() {
+    return ['age' => [
+            'age', true
+        ]
+    ];
+}</code></pre>
+
+<h2>Now add this function into prepare items</h2>
+<pre><code>function prepare_items() {
+    // get columns
+    $this->_column_headers = array($this->get_columns(), array(), $this->get_sortable_columns());
+}</code></pre>
+
+<h2></h2>
