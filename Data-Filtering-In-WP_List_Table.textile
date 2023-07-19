@@ -59,9 +59,7 @@ class Persons_Table extends WP_List_Table {
             'sex' => 'Sex'
         ];
     }
-    /**
-     * For sortable columns
-     */
+   //For sortable columns
     function get_sortable_columns() {
         return ['age' => [
                 'age', true
@@ -92,9 +90,7 @@ class Persons_Table extends WP_List_Table {
     function prepare_items() {
         // get columns
         $this->_column_headers = array($this->get_columns(), array(), $this->get_sortable_columns());
-        /**
-         * Create a pagination
-         */
+        // Create a pagination
         $total_page = count($this->_items);
         $per_page = 6;
         $paged = $_REQUEST['paged'] ?? 1;
@@ -113,10 +109,7 @@ class Persons_Table extends WP_List_Table {
 }</code></pre>
 <br/><br/>
 <pre><code><?php
-/**
- * @package data_table
- */
-/*
+//package data_table 
 Plugin Name: Data table
 Plugin URI: https://ptc.com/
 Description: Data table plugin is a light weight for count words.
@@ -167,9 +160,7 @@ function datatable_display_func() {
     if(isset($_REQUEST['filter_s']) && !empty($_REQUEST['filter_s'])) {
         $data = array_filter($data, 'datatable_filter_sex');
     }
-    /**
-     * Order functionality
-     */
+    // Order functionality
     $orderby = $_REQUEST['orderby'] ?? '';
     $order = $_REQUEST['order'] ?? '';
     if('age' == $orderby) {
