@@ -100,3 +100,7 @@
 <li><a href="https://github.com/mdhemalakhand1999/WordPressPluginDevelopment/wiki/Data-pagination-in-WP_List_Table">Data pagination in WP_List_Table</a></li>
 <li><a href="https://github.com/mdhemalakhand1999/WordPressPluginDevelopment/wiki/Data-Filtering-In-WP_List_Table">Data Filtering In WP_List_Table</a></li>
 </ol>
+<h2>Database</h2>
+<ol>
+<li><a href="#">Create New Table</a></li>
+</ol>
