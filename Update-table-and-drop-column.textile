@@ -1,0 +1,90 @@
+<h2>Let's create a option for store our plugin version</h2>
+<pre><code>add_option("dbdemo_db_version", WPDEMO_DB_VERSION);</code></pre>
+<h2>create a database row with column</h2>
+<pre><code>$sql = "CREATE TABLE {$table_name} (
+    id INT NOT NULL AUTO_INCREMENT,
+    name VARCHAR(250),
+    email VARCHAR(250),
+    PRIMARY KEY(id)
+)";
+require_once (ABSPATH. 'wp-admin/includes/upgrade.php');
+dbDelta($sql);</code></pre>
+
+<h2>If version not match then create same column but with extra "age" field</h2>
+<pre><code>// add custom option for manage version of our plugin
+add_option("dbdemo_db_version", WPDEMO_DB_VERSION);
+// if option is update then add extra field into table
+if(get_option('dbdemo_db_version') != WPDEMO_DB_VERSION) {
+    $sql = "CREATE TABLE {$table_name} (
+        id INT NOT NULL AUTO_INCREMENT,
+        name VARCHAR(250),
+        email VARCHAR(250),
+        age INT,
+        PRIMARY KEY(id)
+    )";
+    require_once (ABSPATH. 'wp-admin/includes/upgrade.php');
+    dbDelta($sql);
+    update_option('dbdemo_db_version', WPDEMO_DB_VERSION);
+}</code></pre>
+
+<h2>For every load, if plugin version changed, then remove this "age" column</h2>
+<pre><code>// drop db if version not match
+function wpdb_plugins_loaded() {
+    global $wpdb;
+    $table_name = $wpdb->prefix. "persons";
+    if(get_post_meta("dbdemo_db_version") != WPDEMO_DB_VERSION) {
+        $sql = "ALTER TABLE {$table_name} DROP COLUMN age";
+        $wpdb->query($sql); 
+    }
+    update_option("dbdemo_db_version", WPDEMO_DB_VERSION);
+}
+add_action("plugins_loaded", "wpdb_plugins_loaded");</code></pre>
+
+<h2>Here is full code</h2>
+<pre><code>define("WPDEMO_DB_VERSION", "1.3");
+
+function dbdemo_init() {
+    // for deal with db we need first get $wpdb variable
+    global $wpdb;
+    // get wp table prefix
+    $table_name = $wpdb->prefix. "persons";
+    // sql query for create table and field
+    $sql = "CREATE TABLE {$table_name} (
+        id INT NOT NULL AUTO_INCREMENT,
+        name VARCHAR(250),
+        email VARCHAR(250),
+        PRIMARY KEY(id)
+    )";
+    require_once (ABSPATH. 'wp-admin/includes/upgrade.php');
+    dbDelta($sql);
+    // add custom option for manage version of our plugin
+    add_option("dbdemo_db_version", WPDEMO_DB_VERSION);
+    // if option is update then add extra field into table
+    if(get_option('dbdemo_db_version') != WPDEMO_DB_VERSION) {
+        $sql = "CREATE TABLE {$table_name} (
+            id INT NOT NULL AUTO_INCREMENT,
+            name VARCHAR(250),
+            email VARCHAR(250),
+            age INT,
+            PRIMARY KEY(id)
+        )";
+        require_once (ABSPATH. 'wp-admin/includes/upgrade.php');
+        dbDelta($sql);
+        update_option('dbdemo_db_version', WPDEMO_DB_VERSION);
+    }
+}
+register_activation_hook(__FILE__, 'dbdemo_init');
+
+
+
+// drop db if version not match
+function wpdb_plugins_loaded() {
+    global $wpdb;
+    $table_name = $wpdb->prefix. "persons";
+    if(get_post_meta("dbdemo_db_version") != WPDEMO_DB_VERSION) {
+        $sql = "ALTER TABLE {$table_name} DROP COLUMN age";
+        $wpdb->query($sql); 
+    }
+    update_option("dbdemo_db_version", WPDEMO_DB_VERSION);
+}
+add_action("plugins_loaded", "wpdb_plugins_loaded");</code></pre>
