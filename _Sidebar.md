@@ -104,5 +104,5 @@
 <ol>
 <li><a href="https://github.com/mdhemalakhand1999/WordPressPluginDevelopment/wiki/Create-New-Table">Create New Table</a></li>
 <li><a href="https://github.com/mdhemalakhand1999/WordPressPluginDevelopment/wiki/Update-table-and-drop-column#create-a-database-row-with-column">Update table and drop column</a></li>
-
+<li><a href="https://github.com/mdhemalakhand1999/WordPressPluginDevelopment/wiki/Insert-data-into-table-on-activate-and-flush-data-on-deactivate-plugin">Insert data into table on activate and flush data on deactivate plugin</a></li>
 </ol>
