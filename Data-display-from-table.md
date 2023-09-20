@@ -6,7 +6,7 @@ add_action("admin_menu", function() {
 function dbdemo_admin_page() {
     global $wpdb;
     $table_name = $wpdb->prefix. "persons";
-    echo "<h2>DB Demo</h2>";
+    echo "DB Demo";
     $id = $_GET['pid'] ?? 0;
     $id = sanitize_key($id);
     if($id) {
