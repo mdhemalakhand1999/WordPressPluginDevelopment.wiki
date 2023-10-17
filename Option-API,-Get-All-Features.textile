@@ -1,0 +1,62 @@
+What is option api
+=====================================================================
+option api used as like key-value pair.
+using this, we can insert data into options table ( by default its, wp_options )
+Add a option
+—-----------------------------
+We can add option like this
+$key = "option_key";
+$value = "option_value";
+add_option($key, $value);
+
+We can also add array into option ( it would be better if we encode our data for secure readability )
+Example: 
+—------
+<?php
+$key = "option_key";
+$value = ['value1', 'value2', 'value3', 'value4'];
+add_option($key, json_encode($value));
+
+Get a option
+—--------------------------------
+We can get our option using get_option()
+like this:
+const my_option = get_option("option_key")
+Note: we can get array value also by the same process.
+
+Filter an option:
+—----------------------------
+We can filter option using this structure
+$key = "option_key";
+add_filter( "option_". $key, function($value) {
+    return strtoupper($value);
+} )
+
+Here in $key, wi will be our option key, and in $value, will store our value, and finally we can customize and return our value as we need.
+
+Update an option:
+—-----------------------------
+<?php
+$key = "option_key";
+$value = "option_value";
+update_option($key, $value);
+
+Note: If option value not exists, it will create this value automatically, otherwise it will update this value
+
+Update a array
+—------------------------------------
+<?php
+$key = "option_key";
+$value = ["value1", "value2", "value3"];
+update_option($key, $value);
+
+Note: This will completely replace all data of "option_key" option's value, so be careful about that.
+
+Delete an option
+—---------------------------
+We can delete an option using delete_option
+Example:
+<?php
+$key = "option_key";
+delete_option( $key );
+
