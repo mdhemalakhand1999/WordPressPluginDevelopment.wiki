@@ -116,3 +116,8 @@
 <ol>
 <li><a href="https://github.com/mdhemalakhand1999/WordPressPluginDevelopment/wiki/Transient-Api-All-you-need-to-know">Transient Api All you need to know</a></li>
 </ol>
+<h2>Roles And Capabilities</h2>
+<ol>
+<li><a href="https://github.com/mdhemalakhand1999/WordPressPluginDevelopment/wiki/Role-and-capabilities">Role and capabilities
+</a></li>
+</ol>
