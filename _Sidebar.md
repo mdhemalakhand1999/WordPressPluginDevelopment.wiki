@@ -108,3 +108,7 @@
 <li><a href="https://github.com/mdhemalakhand1999/WordPressPluginDevelopment/wiki/Data-display-from-table">Data display from table</a></li>
 <li><a href="https://github.com/mdhemalakhand1999/WordPressPluginDevelopment/wiki/Create-Form-And-insert-data">Create Form And insert data</a></li>
 </ol>
+<h2>Option API</h2>
+<ol>
+<li><a href="https://github.com/mdhemalakhand1999/WordPressPluginDevelopment/wiki/Option-API,-Get-All-Features">Option API, Get All Features</a></li>
+</ol>
