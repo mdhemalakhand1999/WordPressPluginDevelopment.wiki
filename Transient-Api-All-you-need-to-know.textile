@@ -1,0 +1,52 @@
+What is transient api
+—-------------------------------------------------------------
+Basically in the transient api, we can set expiry time like cookies.
+
+Set transient
+—-------------
+We can set transient by set_transient() method
+Example:
+<?php
+$key = "option_key";
+$value = "option_value";
+$expiration = 1*60; // ( for 60 second or 1 minute )
+set_transient( $key, $value, $expiration );
+
+Set complex transient
+—-------------
+we can also set complex transient like this:
+
+<?php
+$key = "option_key";
+$arr = [$value1, $value2, $value3, ...];
+set_transient( $key, $arr );
+
+
+Get transient
+—-------------
+We can get transient by get_transient() method
+Example: 
+<?php
+$key = "option_key";
+get_transient( $key )
+
+Note: if we compare transient data, we always check it by three equal (===)
+
+Add filter to transient
+—---------------------
+We can use filter into transition ( note: if we return false, it will return transient value, otherwise we can return other data )
+
+Example:
+<?php
+$key = "option_key";
+add_action("pre_transient_".$key, function() {
+    return false; // this will return default transient value
+});
+
+Delete transient
+—-------------------
+We can delete transient like this
+Example:
+<?php
+$key = "option_key";
+delete_transient( $key );
