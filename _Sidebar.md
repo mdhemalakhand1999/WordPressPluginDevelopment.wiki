@@ -112,3 +112,7 @@
 <ol>
 <li><a href="https://github.com/mdhemalakhand1999/WordPressPluginDevelopment/wiki/Option-API,-Get-All-Features">Option API, Get All Features</a></li>
 </ol>
+<h2>Transient API</h2>
+<ol>
+<li><a href="https://github.com/mdhemalakhand1999/WordPressPluginDevelopment/wiki/Transient-Api-All-you-need-to-know">Transient Api All you need to know</a></li>
+</ol>
